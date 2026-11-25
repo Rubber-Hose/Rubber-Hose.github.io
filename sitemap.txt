@@ -1,0 +1,10 @@
+http://example.com/personal/about.html
+http://example.com/2026/11/23/hello-world/
+http://example.com/galleryGroup/index.html
+http://example.com/galleryGroup/marvel/index.html
+http://example.com/shuoshuo/index.html
+http://example.com/galleryGroup/wallpaper/index.html
+http://example.com/link/index.html
+http://example.com/categories/index.html
+http://example.com/tags/index.html
+http://example.com/
