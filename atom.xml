@@ -10,7 +10,29 @@
   <rights>All rights reserved 2026, Rubber-Hose</rights>
   <subtitle>Rubber-Hose</subtitle>
   <title>Rubber-Hose</title>
-  <updated>2026-11-24T02:00:00.000Z</updated>
+  <updated>2026-11-26T02:00:00.000Z</updated>
+  <entry>
+    <author>
+      <name>Rubber-Hose</name>
+    </author>
+    <category term="材料" scheme="http://example.com/categories/%E6%9D%90%E6%96%99/"/>
+    <category term="EPDM" scheme="http://example.com/tags/EPDM/"/>
+    <category term="EPDM+FKM" scheme="http://example.com/tags/EPDM-FKM/"/>
+    <category term="PA12" scheme="http://example.com/tags/PA12/"/>
+    <category term="PAA" scheme="http://example.com/tags/PAA/"/>
+    <category term="TPV" scheme="http://example.com/tags/TPV/"/>
+    <category term="铝管" scheme="http://example.com/tags/%E9%93%9D%E7%AE%A1/"/>
+    <category term="硅胶管" scheme="http://example.com/tags/%E7%A1%85%E8%83%B6%E7%AE%A1/"/>
+    <content>
+      <![CDATA[<table><thead><tr><th>材料</th><th>典型工作温度</th><th>优点</th><th>短板</th><th>适用回路</th></tr></thead><tbody><tr><td>EPDM（硫化）</td><td>-40~125℃；芳纶增强可达 150℃</td><td>乙二醇相容性好、耐候、抗臭氧、成本适中</td><td>渗透高于 PA&#x2F;氟内衬；长期接触矿物油老化</td><td>电池冷却、电机电控常规回路、暖风回路</td></tr><tr><td>EPDM+FKM 氟内衬</td><td>-40~125℃</td><td>乙二醇蒸汽渗透显著降低、析出少</td><td>成本上升</td><td>长周期高可靠项目、高频快充车型</td></tr><tr><td>PA12</td><td>-40~120℃</td><td>低渗透、轻量化、尺寸稳定、适配快插</td><td>不可大角度反复弯折，低温冲击有边界</td><td>底盘固定硬管、电池包内管路</td></tr><tr><td>PA612</td><td>-40~115℃</td><td>成本低于 PA12</td><td>耐水解略弱</td><td>非核心分支回路</td></tr><tr><td>PPA</td><td>-40~140℃</td><td>耐高温、耐水解</td><td>成本高</td><td>电机出口、减速器高温支路</td></tr><tr><td>TPV</td><td>-40~110℃</td><td>可回收、成型快、轻量化</td><td>耐脉冲&#x2F;老化弱于硫化 EPDM</td><td>低压短距离柔性支路</td></tr><tr><td>铝管</td><td>-40~150℃+</td><td>零渗透、耐压高</td><td>无柔性、振动疲劳风险、需防腐</td><td>底盘长程固定管路、商用车</td></tr><tr><td>硅胶管</td><td>-60~180℃</td><td>低温柔性极好</td><td>乙二醇渗透率很高、不耐油雾</td><td>试验台&#x2F;改装件；量产封闭主回路不推荐</td></tr></tbody></table><blockquote><p><strong>禁忌</strong>：普通 NBR 丁腈橡胶不适合乙二醇冷却液回路，溶胀老化快，禁止选用。</p></blockquote>]]>
+    </content>
+    <id>http://example.com/2026/11/26/%E4%B8%BB%E6%B5%81%E6%9D%90%E6%96%99%E4%B8%8E%E6%B8%A9%E5%BA%A6%E5%8C%BA%E9%97%B4%E5%AF%B9%E6%AF%94/</id>
+    <link href="http://example.com/2026/11/26/%E4%B8%BB%E6%B5%81%E6%9D%90%E6%96%99%E4%B8%8E%E6%B8%A9%E5%BA%A6%E5%8C%BA%E9%97%B4%E5%AF%B9%E6%AF%94/"/>
+    <published>2026-11-26T02:00:00.000Z</published>
+    <summary>主流材料与温度区间对比</summary>
+    <title>主流材料与温度区间对比</title>
+    <updated>2026-11-26T02:00:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Rubber-Hose</name>
