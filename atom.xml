@@ -10,7 +10,30 @@
   <rights>All rights reserved 2026, Rubber-Hose</rights>
   <subtitle>Rubber-Hose</subtitle>
   <title>Rubber-Hose</title>
-  <updated>2026-11-23T13:43:25.753Z</updated>
+  <updated>2026-11-24T02:00:00.000Z</updated>
+  <entry>
+    <author>
+      <name>Rubber-Hose</name>
+    </author>
+    <category term="材料" scheme="http://example.com/categories/%E6%9D%90%E6%96%99/"/>
+    <category term="EPDM" scheme="http://example.com/tags/EPDM/"/>
+    <category term="NBR" scheme="http://example.com/tags/NBR/"/>
+    <category term="ECO" scheme="http://example.com/tags/ECO/"/>
+    <category term="AEM" scheme="http://example.com/tags/AEM/"/>
+    <category term="FKM" scheme="http://example.com/tags/FKM/"/>
+    <category term="VMQ" scheme="http://example.com/tags/VMQ/"/>
+    <category term="FVMQ" scheme="http://example.com/tags/FVMQ/"/>
+    <category term="PVC" scheme="http://example.com/tags/PVC/"/>
+    <content>
+      <![CDATA[<table><thead><tr><th><strong>候选材料</strong></th><th><strong>耐冷却液</strong></th><th><strong>耐油性</strong></th><th><strong>耐温（长期&#x2F;峰值）</strong></th><th><strong>耐候&#x2F;臭氧</strong></th><th><strong>成本</strong></th><th><strong>适用场景</strong></th><th><strong>选型结论</strong></th><th><strong>否决项 &#x2F; 风险</strong></th><th><strong>关键引用标准</strong></th></tr></thead><tbody><tr><td><strong>EPDM</strong>  三元乙丙橡胶</td><td><strong>优</strong></td><td>差</td><td>-40~150 &#x2F; 175℃</td><td><strong>优</strong></td><td>低</td><td>冷却系统放水管（首选）</td><td><strong>★ 常规首选</strong></td><td>纯EPDM不耐油，严禁用于含油介质</td><td>SAE J20 R1&#x2F;R3, ISO 4081</td></tr><tr><td><strong>NBR</strong>  丁腈橡胶</td><td>差（会膨胀）</td><td><strong>优</strong></td><td>-40~100 &#x2F; 120℃</td><td>中</td><td>低</td><td>油雾&#x2F;油气管路，不用于防冻液</td><td><strong>禁用（防冻液）</strong></td><td>长期接触防冻液会吸乙二醇膨胀、渗液</td><td>ASTM D471 &#x2F; ISO 1817</td></tr><tr><td><strong>ECO</strong>  氯醇橡胶</td><td>中</td><td><strong>优</strong></td><td>-40~135 &#x2F; 150℃</td><td><strong>优</strong></td><td>中</td><td>PCV管、EVAP管、带油呼吸管</td><td>带油工况可选</td><td>成本高于NBR，需确认供应商硫化工艺</td><td>SAE J30, SAE J2027</td></tr><tr><td><strong>AEM</strong>  乙烯丙烯酸酯</td><td>良</td><td>良</td><td>150 &#x2F; 175℃</td><td><strong>优</strong></td><td>中高</td><td>高温带油工况</td><td>高温可选</td><td>低温脆性需验证，装配时避免过度弯折</td><td>ISO 11424</td></tr><tr><td><strong>FKM</strong>  氟橡胶</td><td><strong>优</strong></td><td><strong>优</strong></td><td>-20~200 &#x2F; 250℃</td><td><strong>优</strong></td><td>高</td><td>强耐油&#x2F;耐化学，多做内衬</td><td>内衬复合</td><td>柔性差、价格昂贵，不适合做外层纯胶管</td><td>ASTM D1418</td></tr><tr><td><strong>VMQ</strong>  硅胶（多层增强）</td><td>良</td><td>差</td><td>-60~180 &#x2F; 200℃</td><td><strong>优</strong></td><td>中高</td><td>高温&#x2F;改装&#x2F;液冷支路</td><td>高温升级</td><td>水汽渗透率高于EPDM，日常代步性价比低</td><td>客户企业标准</td></tr><tr><td><strong>FVMQ</strong>  氟硅胶</td><td><strong>优</strong></td><td><strong>优</strong></td><td>-60~200℃</td><td><strong>优</strong></td><td>高</td><td>耐油雾+宽温，长寿命</td><td>高端长寿命</td><td>成本极高，仅用于核心安全件或极端工况</td><td>客户企业标准</td></tr><tr><td><strong>PVC</strong>  波纹管</td><td>中</td><td>差</td><td>-10~60℃</td><td>中</td><td>低</td><td>天窗&#x2F;空调冷凝排水</td><td>纯排水可选</td><td>低温发硬易脆裂，严禁用于机舱高温区</td><td>客户企业标准</td></tr></tbody></table>]]>
+    </content>
+    <id>http://example.com/2026/11/24/%E5%B8%B8%E7%94%A8%E8%83%B6%E7%AE%A1%E6%9D%90%E6%96%99%E5%AF%B9%E6%AF%94/</id>
+    <link href="http://example.com/2026/11/24/%E5%B8%B8%E7%94%A8%E8%83%B6%E7%AE%A1%E6%9D%90%E6%96%99%E5%AF%B9%E6%AF%94/"/>
+    <published>2026-11-24T02:00:00.000Z</published>
+    <summary>常用胶管材料对比</summary>
+    <title>常用胶管材料对比</title>
+    <updated>2026-11-24T02:00:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Rubber-Hose</name>

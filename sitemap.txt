@@ -1,4 +1,5 @@
 http://example.com/personal/about.html
+http://example.com/2026/11/24/%E5%B8%B8%E7%94%A8%E8%83%B6%E7%AE%A1%E6%9D%90%E6%96%99%E5%AF%B9%E6%AF%94/
 http://example.com/2026/11/23/hello-world/
 http://example.com/galleryGroup/index.html
 http://example.com/galleryGroup/marvel/index.html
@@ -8,3 +9,12 @@ http://example.com/link/index.html
 http://example.com/categories/index.html
 http://example.com/tags/index.html
 http://example.com/
+http://example.com/tags/EPDM/
+http://example.com/tags/NBR/
+http://example.com/tags/ECO/
+http://example.com/tags/AEM/
+http://example.com/tags/FKM/
+http://example.com/tags/VMQ/
+http://example.com/tags/FVMQ/
+http://example.com/tags/PVC/
+http://example.com/categories/%E6%9D%90%E6%96%99/
