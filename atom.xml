@@ -15,6 +15,38 @@
     <author>
       <name>Rubber-Hose</name>
     </author>
+    <category term="国家标准" scheme="http://example.com/categories/%E5%9B%BD%E5%AE%B6%E6%A0%87%E5%87%86/"/>
+    <category term="橡胶" scheme="http://example.com/tags/%E6%A9%A1%E8%83%B6/"/>
+    <content>
+      <![CDATA[<p>橡胶和塑料软管及软管组合件</p><p>耐吸扁性能的测定</p><p>警告——使用本标准的人员应有正规实验室工作的实践经验。本标准并未指出所有可能的安全问题。使用者有责任采取适当的安全和健康措施，并保证符合国家有关法规规定的条件。</p><h4 id="1-范围"><a href="#1-范围" class="headerlink" title="1 范围"></a>1 范围</h4><p>本标准依据软管内径规定了如下两种测定软管耐吸扁性能的方法：</p><p>方法 A——适用于公称内径 80 mm(含 80 mm)以下的软管；</p><p>方法 B——适用于公称内径大于 80 mm 的软管。</p><h4 id="2-规范性引用文件"><a href="#2-规范性引用文件" class="headerlink" title="2 规范性引用文件"></a>2 规范性引用文件</h4><p>下列文件中的条款通过本标准的引用而成为本标准的条款。凡是注日期的引用文件，其随后所有的修改单(不包括勘误的内容)或修订版均不适用于本标准，然而，鼓励根据本标准达成协议的各方研究是否可使用这些文件的最新版本。凡是不注日期的引用文件，其最新版本适用于本标准。</p><p>GB&#x2F;T 2941 橡胶物理试验方法试样制备和调节通用程序(GB&#x2F;T 2941—2006,ISO 23529:2004,IDT)</p><h4 id="3-试样"><a href="#3-试样" class="headerlink" title="3 试样"></a>3 试样</h4><p>应使用无端部管接头的最小试验长度 5 倍于公称内径的或者 1 m 长的试样，以最长者为准；如果长度小于 1 m，则使用整根软管或软管组合件。</p><h4 id="4-试样的调节"><a href="#4-试样的调节" class="headerlink" title="4 试样的调节"></a>4 试样的调节</h4><p>在软管制造后 24 h 之内不应进行试验(参见 GB&#x2F;T 2941)。试验之前，试样应在标准温度下(见 GB&#x2F;T 2941)调节至少 3 h；除非买方和制造厂另有协定，这一调节时间可为软管制造后 24 h 的一部分。</p><h4 id="5-试验程序-方法-A"><a href="#5-试验程序-方法-A" class="headerlink" title="5 试验程序(方法 A)"></a>5 试验程序(方法 A)</h4><p>将软管尽可能地放置在一平面上，将一端塞住，形成一气密密封。向软管内放入一个直径为软管内径 0.9 倍以下，精确到整数毫米的光滑实心球，然后将软管的开口端连接到真空泵和仪表上。在 60 s 之内将软管的内压降至规定的试验压力，并将此压力保持要求的时间，保持时间不应少于 10 min。</p><p>在保持规定压力的同时，检查软管外部是否有塌瘪或凹陷的迹象，然后倾斜软管，使实心球通过整根软管，以检查是否有因内部变形而引起的任何阻塞。</p><h4 id="6-试验程序-方法-B"><a href="#6-试验程序-方法-B" class="headerlink" title="6 试验程序(方法 B)"></a>6 试验程序(方法 B)</h4><p>在软管的两端安装上透明的气密封板，其中一端连接到真空泵和仪表上。在 60 s 之内将软管内压降至规定的试验压力，并将此压力保持要求的时间，保持时间不应少于 10 min。</p><p>在保持降低后的压力的同时，用通过一端的透明板照明，通过另一端透明板检查软管内部，再检查软管外部有无脱层、凹陷或塌瘪现象。</p><h4 id="7-试验报告"><a href="#7-试验报告" class="headerlink" title="7 试验报告"></a>7 试验报告</h4><p>a) 本标准编号；</p><p>b) 所试验的软管全称；</p><p>c) 所使用的试验方法；</p><p>d) 抽吸压力，负千帕；</p><p>e) 抽吸时间；</p><p>f) 试验过程中对软管的观测结果，如果适用，包括实心球是否通过整根软管试样；</p><p>g) 试验日期。</p><hr>]]>
+    </content>
+    <id>http://example.com/2026/11/28/%E6%A9%A1%E8%83%B6%E5%92%8C%E5%A1%91%E6%96%99%E8%BD%AF%E7%AE%A1%E5%8F%8A%E8%BD%AF%E7%AE%A1%E7%BB%84%E5%90%88%E4%BB%B6%E8%80%90%E5%90%B8%E6%89%81%E6%80%A7%E8%83%BD%E7%9A%84%E6%B5%8B%E5%AE%9A/</id>
+    <link href="http://example.com/2026/11/28/%E6%A9%A1%E8%83%B6%E5%92%8C%E5%A1%91%E6%96%99%E8%BD%AF%E7%AE%A1%E5%8F%8A%E8%BD%AF%E7%AE%A1%E7%BB%84%E5%90%88%E4%BB%B6%E8%80%90%E5%90%B8%E6%89%81%E6%80%A7%E8%83%BD%E7%9A%84%E6%B5%8B%E5%AE%9A/"/>
+    <published>2026-11-28T02:00:00.000Z</published>
+    <summary>橡胶和塑料软管及软管组合件耐吸扁性能的测定</summary>
+    <title>橡胶和塑料软管及软管组合件耐吸扁性能的测定</title>
+    <updated>2026-11-28T02:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Rubber-Hose</name>
+    </author>
+    <category term="材料" scheme="http://example.com/categories/%E6%9D%90%E6%96%99/"/>
+    <category term="硅胶管" scheme="http://example.com/tags/%E7%A1%85%E8%83%B6%E7%AE%A1/"/>
+    <content>
+      <![CDATA[<p>耐高温硅胶和普通硅胶的核心区别，本质上就是<strong>生胶分子结构、填料体系、硫化工艺</strong>这三板斧的差距，直接决定了它们能扛多少度、能用多久、用在什么场景。</p><hr><h2 id="一、分子结构：主链一样，侧基不同"><a href="#一、分子结构：主链一样，侧基不同" class="headerlink" title="一、分子结构：主链一样，侧基不同"></a>一、分子结构：主链一样，侧基不同</h2><p>两者都是以 <strong>Si-O-Si 硅氧主链</strong>为基础，但侧基（挂在主链上的”小基团”）决定了耐热上限：</p><table><thead><tr><th></th><th>普通硅胶</th><th>耐高温硅胶</th></tr></thead><tbody><tr><td><strong>典型生胶</strong>​</td><td>二甲基硅橡胶（侧基全是甲基 -CH₃）</td><td>甲基乙烯基硅橡胶（引入少量乙烯基 -CH&#x3D;CH₂）；更高端用<strong>甲基苯基硅橡胶</strong>（引入苯基 -C₆H₅）</td></tr><tr><td><strong>键能差异</strong>​</td><td>甲基在高温下易被氧化断裂，侧基分解温度约 200~230℃</td><td>乙烯基让交联更均匀、热稳定性更好；苯基能打断氧化链反应、吸收热辐射，把分解温度推到 250~300℃+</td></tr><tr><td><strong>类比</strong>​</td><td>普通硅胶像”纯棉T恤”，日常够用但怕暴晒</td><td>耐高温硅胶像”阻燃工装”，结构设计就是为了扛极端环境</td></tr></tbody></table><blockquote><p>💡 简单记：<strong>侧基越”稳”，耐温越高</strong>。甲基→乙烯基→苯基&#x2F;氟硅，是一条明确的升级路线。</p></blockquote><hr><h2 id="二、配方填料：耐高温款加了”护甲”"><a href="#二、配方填料：耐高温款加了”护甲”" class="headerlink" title="二、配方填料：耐高温款加了”护甲”"></a>二、配方填料：耐高温款加了”护甲”</h2><table><thead><tr><th></th><th>普通硅胶</th><th>耐高温硅胶</th></tr></thead><tbody><tr><td><strong>补强填料</strong>​</td><td>沉淀法白炭黑为主，成本低</td><td><strong>气相法白炭黑</strong>（比表面积大、纯度高），补强效果强得多</td></tr><tr><td><strong>耐热添加剂</strong>​</td><td>基本不加</td><td>必加 <strong>Fe₂O₃、CeO₂、TiO₂</strong>​ 等金属氧化物，捕捉自由基、抑制主链氧化；高端款加陶瓷粉&#x2F;玻璃微珠扛短时超高温</td></tr><tr><td><strong>硫化体系</strong>​</td><td>缩合型（室温固化）、过氧化物型都有</td><td><strong>几乎只用过氧化物或铂金硫化</strong>，交联密度高、耐热老化好；缩合型因有小分子副产物，高温易分解出气</td></tr></tbody></table><hr><h2 id="三、性能参数对比（一张表看全）"><a href="#三、性能参数对比（一张表看全）" class="headerlink" title="三、性能参数对比（一张表看全）"></a>三、性能参数对比（一张表看全）</h2><table><thead><tr><th>指标</th><th>普通硅胶</th><th>耐高温硅胶</th><th>差距说明</th></tr></thead><tbody><tr><td><strong>长期耐温</strong>​</td><td>-40~200℃</td><td>200~250℃（苯基&#x2F;氟硅可达 300℃）</td><td>差 50~100℃</td></tr><tr><td><strong>短时峰值</strong>​</td><td>230~250℃</td><td>300~350℃+</td><td>耐高温款短时余量大得多</td></tr><tr><td><strong>250℃×72h 老化后</strong>​</td><td>硬度飙升、表面发粘开裂、压缩永久变形 &gt;50%</td><td>硬度变化 ≤10 度、外观完好、压缩变形 &lt;30%</td><td>这是区分两者的<strong>实战指标</strong>​</td></tr><tr><td><strong>压缩永久变形（高温下）</strong>​</td><td>较大，密封易失效</td><td>小得多，长期密封可靠</td><td>工业密封件的关键差异</td></tr><tr><td><strong>机械强度（常温）</strong>​</td><td>拉伸 5~8 MPa</td><td>拉伸 8~12 MPa（气相白炭黑补强）</td><td>耐高温款强度也更好</td></tr><tr><td><strong>电气性能（高温下）</strong>​</td><td>250℃ 以上介电损耗明显上升</td><td>高温下仍保持良好绝缘</td><td>电子灌封场景的分水岭</td></tr><tr><td><strong>成本</strong>​</td><td>基准</td><td>约为普通硅胶的 <strong>1.5~3 倍</strong>​</td><td>生胶+填料+工艺全面升级</td></tr></tbody></table><hr><h2 id="四、外观能分辨吗？"><a href="#四、外观能分辨吗？" class="headerlink" title="四、外观能分辨吗？"></a>四、外观能分辨吗？</h2><p>老实说，<strong>肉眼很难 100% 区分</strong>，但有几个经验性线索：</p><table><thead><tr><th>观察点</th><th>普通硅胶</th><th>耐高温硅胶</th></tr></thead><tbody><tr><td><strong>手感&#x2F;弹性</strong>​</td><td>偏软弹，拉伸后回弹略慢</td><td>手感更”紧实”，拉伸回弹干脆</td></tr><tr><td><strong>透明度</strong>​</td><td>半透明到乳白常见</td><td>气相白炭黑填充的多为<strong>瓷白&#x2F;不透明</strong>（食品级铂金硫化款也有透明的，不能单凭颜色判断）</td></tr><tr><td><strong>气味（新开封）</strong>​</td><td>可能有轻微酸味（缩合型残留）</td><td>优质过氧化物&#x2F;铂金硫化款几乎无味</td></tr><tr><td><strong>燃烧测试</strong>​</td><td>白烟、灰烬白色粉末</td><td>同样阻燃，但耐高温款离火自熄更快（填料多）</td></tr></tbody></table><blockquote><p>⚠️ 燃烧测试有破坏性，不建议对成品做。最靠谱的还是<strong>看厂家提供的耐温曲线和老化报告</strong>。</p></blockquote><hr><h2 id="五、怎么选？一句话对号入座"><a href="#五、怎么选？一句话对号入座" class="headerlink" title="五、怎么选？一句话对号入座"></a>五、怎么选？一句话对号入座</h2><table><thead><tr><th>你的场景</th><th>选哪个</th><th>理由</th></tr></thead><tbody><tr><td>手机壳、遥控器按键、普通密封圈（&lt;150℃）</td><td><strong>普通硅胶</strong>​</td><td>性价比最高，性能绰绰有余</td></tr><tr><td>烤箱密封条、发动机垫片、锅炉接口（200~250℃ 长期）</td><td><strong>耐高温混炼胶（HTV）</strong>​</td><td>长期耐温 + 低压缩变形，工业级可靠</td></tr><tr><td>涡轮增压管、燃油系统密封（-40~275℃ + 耐油）</td><td><strong>氟硅橡胶</strong>​</td><td>唯一同时扛高温+耐油的选择</td></tr><tr><td>航天密封件、深冷+高温交替（-70~300℃）</td><td><strong>苯基硅橡胶</strong>​</td><td>宽温域 + 耐辐射</td></tr><tr><td>烘焙模具、婴儿奶嘴、食品接触</td><td><strong>食品级硅胶</strong>（看具体耐温标注）</td><td>关键不是”耐不耐高温”，而是<strong>有没有 GB 4806.16 &#x2F; FDA &#x2F; LFGB 认证</strong>；食品级也有普通款和耐高温款之分</td></tr></tbody></table><hr><h2 id="六、最容易踩的坑"><a href="#六、最容易踩的坑" class="headerlink" title="六、最容易踩的坑"></a>六、最容易踩的坑</h2><ol><li>**把”短时峰值”当”长期工作温度”**：标 300℃ 的胶，连续跑 300℃ 可能 3 个月就硬化开裂，长期用建议降 20~30℃ 留余量。</li><li><strong>食品级 ≠ 耐高温</strong>：食品级说的是<strong>安全无毒</strong>，耐温是另一回事。买烘焙模具一定要同时确认”食品级认证”和”耐温 ≥230℃”。</li><li><strong>缩合型硅胶别上高温</strong>：室温固化的缩合型（AB 混合后固化那种）高温会持续释放小分子，不适合 200℃+ 工况。</li></ol><hr>]]>
+    </content>
+    <id>http://example.com/2026/11/28/%E8%80%90%E9%AB%98%E6%B8%A9%E7%A1%85%E8%83%B6%E5%92%8C%E6%99%AE%E9%80%9A%E7%A1%85%E8%83%B6%E7%9A%84%E5%8C%BA%E5%88%AB/</id>
+    <link href="http://example.com/2026/11/28/%E8%80%90%E9%AB%98%E6%B8%A9%E7%A1%85%E8%83%B6%E5%92%8C%E6%99%AE%E9%80%9A%E7%A1%85%E8%83%B6%E7%9A%84%E5%8C%BA%E5%88%AB/"/>
+    <published>2026-11-28T02:00:00.000Z</published>
+    <summary>耐高温硅胶和普通硅胶的区别</summary>
+    <title>耐高温硅胶和普通硅胶的区别</title>
+    <updated>2026-11-28T02:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Rubber-Hose</name>
+    </author>
     <category term="配件" scheme="http://example.com/categories/%E9%85%8D%E4%BB%B6/"/>
     <category term="快插接头" scheme="http://example.com/tags/%E5%BF%AB%E6%8F%92%E6%8E%A5%E5%A4%B4/"/>
     <content>
@@ -43,38 +75,6 @@
     <published>2026-11-28T02:00:00.000Z</published>
     <summary>清洁度试验标准</summary>
     <title>清洁度试验标准</title>
-    <updated>2026-11-28T02:00:00.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Rubber-Hose</name>
-    </author>
-    <category term="材料" scheme="http://example.com/categories/%E6%9D%90%E6%96%99/"/>
-    <category term="硅胶管" scheme="http://example.com/tags/%E7%A1%85%E8%83%B6%E7%AE%A1/"/>
-    <content>
-      <![CDATA[<p>耐高温硅胶和普通硅胶的核心区别，本质上就是<strong>生胶分子结构、填料体系、硫化工艺</strong>这三板斧的差距，直接决定了它们能扛多少度、能用多久、用在什么场景。</p><hr><h2 id="一、分子结构：主链一样，侧基不同"><a href="#一、分子结构：主链一样，侧基不同" class="headerlink" title="一、分子结构：主链一样，侧基不同"></a>一、分子结构：主链一样，侧基不同</h2><p>两者都是以 <strong>Si-O-Si 硅氧主链</strong>为基础，但侧基（挂在主链上的”小基团”）决定了耐热上限：</p><table><thead><tr><th></th><th>普通硅胶</th><th>耐高温硅胶</th></tr></thead><tbody><tr><td><strong>典型生胶</strong>​</td><td>二甲基硅橡胶（侧基全是甲基 -CH₃）</td><td>甲基乙烯基硅橡胶（引入少量乙烯基 -CH&#x3D;CH₂）；更高端用<strong>甲基苯基硅橡胶</strong>（引入苯基 -C₆H₅）</td></tr><tr><td><strong>键能差异</strong>​</td><td>甲基在高温下易被氧化断裂，侧基分解温度约 200~230℃</td><td>乙烯基让交联更均匀、热稳定性更好；苯基能打断氧化链反应、吸收热辐射，把分解温度推到 250~300℃+</td></tr><tr><td><strong>类比</strong>​</td><td>普通硅胶像”纯棉T恤”，日常够用但怕暴晒</td><td>耐高温硅胶像”阻燃工装”，结构设计就是为了扛极端环境</td></tr></tbody></table><blockquote><p>💡 简单记：<strong>侧基越”稳”，耐温越高</strong>。甲基→乙烯基→苯基&#x2F;氟硅，是一条明确的升级路线。</p></blockquote><hr><h2 id="二、配方填料：耐高温款加了”护甲”"><a href="#二、配方填料：耐高温款加了”护甲”" class="headerlink" title="二、配方填料：耐高温款加了”护甲”"></a>二、配方填料：耐高温款加了”护甲”</h2><table><thead><tr><th></th><th>普通硅胶</th><th>耐高温硅胶</th></tr></thead><tbody><tr><td><strong>补强填料</strong>​</td><td>沉淀法白炭黑为主，成本低</td><td><strong>气相法白炭黑</strong>（比表面积大、纯度高），补强效果强得多</td></tr><tr><td><strong>耐热添加剂</strong>​</td><td>基本不加</td><td>必加 <strong>Fe₂O₃、CeO₂、TiO₂</strong>​ 等金属氧化物，捕捉自由基、抑制主链氧化；高端款加陶瓷粉&#x2F;玻璃微珠扛短时超高温</td></tr><tr><td><strong>硫化体系</strong>​</td><td>缩合型（室温固化）、过氧化物型都有</td><td><strong>几乎只用过氧化物或铂金硫化</strong>，交联密度高、耐热老化好；缩合型因有小分子副产物，高温易分解出气</td></tr></tbody></table><hr><h2 id="三、性能参数对比（一张表看全）"><a href="#三、性能参数对比（一张表看全）" class="headerlink" title="三、性能参数对比（一张表看全）"></a>三、性能参数对比（一张表看全）</h2><table><thead><tr><th>指标</th><th>普通硅胶</th><th>耐高温硅胶</th><th>差距说明</th></tr></thead><tbody><tr><td><strong>长期耐温</strong>​</td><td>-40~200℃</td><td>200~250℃（苯基&#x2F;氟硅可达 300℃）</td><td>差 50~100℃</td></tr><tr><td><strong>短时峰值</strong>​</td><td>230~250℃</td><td>300~350℃+</td><td>耐高温款短时余量大得多</td></tr><tr><td><strong>250℃×72h 老化后</strong>​</td><td>硬度飙升、表面发粘开裂、压缩永久变形 &gt;50%</td><td>硬度变化 ≤10 度、外观完好、压缩变形 &lt;30%</td><td>这是区分两者的<strong>实战指标</strong>​</td></tr><tr><td><strong>压缩永久变形（高温下）</strong>​</td><td>较大，密封易失效</td><td>小得多，长期密封可靠</td><td>工业密封件的关键差异</td></tr><tr><td><strong>机械强度（常温）</strong>​</td><td>拉伸 5~8 MPa</td><td>拉伸 8~12 MPa（气相白炭黑补强）</td><td>耐高温款强度也更好</td></tr><tr><td><strong>电气性能（高温下）</strong>​</td><td>250℃ 以上介电损耗明显上升</td><td>高温下仍保持良好绝缘</td><td>电子灌封场景的分水岭</td></tr><tr><td><strong>成本</strong>​</td><td>基准</td><td>约为普通硅胶的 <strong>1.5~3 倍</strong>​</td><td>生胶+填料+工艺全面升级</td></tr></tbody></table><hr><h2 id="四、外观能分辨吗？"><a href="#四、外观能分辨吗？" class="headerlink" title="四、外观能分辨吗？"></a>四、外观能分辨吗？</h2><p>老实说，<strong>肉眼很难 100% 区分</strong>，但有几个经验性线索：</p><table><thead><tr><th>观察点</th><th>普通硅胶</th><th>耐高温硅胶</th></tr></thead><tbody><tr><td><strong>手感&#x2F;弹性</strong>​</td><td>偏软弹，拉伸后回弹略慢</td><td>手感更”紧实”，拉伸回弹干脆</td></tr><tr><td><strong>透明度</strong>​</td><td>半透明到乳白常见</td><td>气相白炭黑填充的多为<strong>瓷白&#x2F;不透明</strong>（食品级铂金硫化款也有透明的，不能单凭颜色判断）</td></tr><tr><td><strong>气味（新开封）</strong>​</td><td>可能有轻微酸味（缩合型残留）</td><td>优质过氧化物&#x2F;铂金硫化款几乎无味</td></tr><tr><td><strong>燃烧测试</strong>​</td><td>白烟、灰烬白色粉末</td><td>同样阻燃，但耐高温款离火自熄更快（填料多）</td></tr></tbody></table><blockquote><p>⚠️ 燃烧测试有破坏性，不建议对成品做。最靠谱的还是<strong>看厂家提供的耐温曲线和老化报告</strong>。</p></blockquote><hr><h2 id="五、怎么选？一句话对号入座"><a href="#五、怎么选？一句话对号入座" class="headerlink" title="五、怎么选？一句话对号入座"></a>五、怎么选？一句话对号入座</h2><table><thead><tr><th>你的场景</th><th>选哪个</th><th>理由</th></tr></thead><tbody><tr><td>手机壳、遥控器按键、普通密封圈（&lt;150℃）</td><td><strong>普通硅胶</strong>​</td><td>性价比最高，性能绰绰有余</td></tr><tr><td>烤箱密封条、发动机垫片、锅炉接口（200~250℃ 长期）</td><td><strong>耐高温混炼胶（HTV）</strong>​</td><td>长期耐温 + 低压缩变形，工业级可靠</td></tr><tr><td>涡轮增压管、燃油系统密封（-40~275℃ + 耐油）</td><td><strong>氟硅橡胶</strong>​</td><td>唯一同时扛高温+耐油的选择</td></tr><tr><td>航天密封件、深冷+高温交替（-70~300℃）</td><td><strong>苯基硅橡胶</strong>​</td><td>宽温域 + 耐辐射</td></tr><tr><td>烘焙模具、婴儿奶嘴、食品接触</td><td><strong>食品级硅胶</strong>（看具体耐温标注）</td><td>关键不是”耐不耐高温”，而是<strong>有没有 GB 4806.16 &#x2F; FDA &#x2F; LFGB 认证</strong>；食品级也有普通款和耐高温款之分</td></tr></tbody></table><hr><h2 id="六、最容易踩的坑"><a href="#六、最容易踩的坑" class="headerlink" title="六、最容易踩的坑"></a>六、最容易踩的坑</h2><ol><li>**把”短时峰值”当”长期工作温度”**：标 300℃ 的胶，连续跑 300℃ 可能 3 个月就硬化开裂，长期用建议降 20~30℃ 留余量。</li><li><strong>食品级 ≠ 耐高温</strong>：食品级说的是<strong>安全无毒</strong>，耐温是另一回事。买烘焙模具一定要同时确认”食品级认证”和”耐温 ≥230℃”。</li><li><strong>缩合型硅胶别上高温</strong>：室温固化的缩合型（AB 混合后固化那种）高温会持续释放小分子，不适合 200℃+ 工况。</li></ol><hr>]]>
-    </content>
-    <id>http://example.com/2026/11/28/%E8%80%90%E9%AB%98%E6%B8%A9%E7%A1%85%E8%83%B6%E5%92%8C%E6%99%AE%E9%80%9A%E7%A1%85%E8%83%B6%E7%9A%84%E5%8C%BA%E5%88%AB/</id>
-    <link href="http://example.com/2026/11/28/%E8%80%90%E9%AB%98%E6%B8%A9%E7%A1%85%E8%83%B6%E5%92%8C%E6%99%AE%E9%80%9A%E7%A1%85%E8%83%B6%E7%9A%84%E5%8C%BA%E5%88%AB/"/>
-    <published>2026-11-28T02:00:00.000Z</published>
-    <summary>耐高温硅胶和普通硅胶的区别</summary>
-    <title>清洁度试验标准</title>
-    <updated>2026-11-28T02:00:00.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Rubber-Hose</name>
-    </author>
-    <category term="国家标准" scheme="http://example.com/categories/%E5%9B%BD%E5%AE%B6%E6%A0%87%E5%87%86/"/>
-    <category term="橡胶" scheme="http://example.com/tags/%E6%A9%A1%E8%83%B6/"/>
-    <content>
-      <![CDATA[<p>橡胶和塑料软管及软管组合件</p><p>耐吸扁性能的测定</p><p>警告——使用本标准的人员应有正规实验室工作的实践经验。本标准并未指出所有可能的安全问题。使用者有责任采取适当的安全和健康措施，并保证符合国家有关法规规定的条件。</p><h4 id="1-范围"><a href="#1-范围" class="headerlink" title="1 范围"></a>1 范围</h4><p>本标准依据软管内径规定了如下两种测定软管耐吸扁性能的方法：</p><p>方法 A——适用于公称内径 80 mm(含 80 mm)以下的软管；</p><p>方法 B——适用于公称内径大于 80 mm 的软管。</p><h4 id="2-规范性引用文件"><a href="#2-规范性引用文件" class="headerlink" title="2 规范性引用文件"></a>2 规范性引用文件</h4><p>下列文件中的条款通过本标准的引用而成为本标准的条款。凡是注日期的引用文件，其随后所有的修改单(不包括勘误的内容)或修订版均不适用于本标准，然而，鼓励根据本标准达成协议的各方研究是否可使用这些文件的最新版本。凡是不注日期的引用文件，其最新版本适用于本标准。</p><p>GB&#x2F;T 2941 橡胶物理试验方法试样制备和调节通用程序(GB&#x2F;T 2941—2006,ISO 23529:2004,IDT)</p><h4 id="3-试样"><a href="#3-试样" class="headerlink" title="3 试样"></a>3 试样</h4><p>应使用无端部管接头的最小试验长度 5 倍于公称内径的或者 1 m 长的试样，以最长者为准；如果长度小于 1 m，则使用整根软管或软管组合件。</p><h4 id="4-试样的调节"><a href="#4-试样的调节" class="headerlink" title="4 试样的调节"></a>4 试样的调节</h4><p>在软管制造后 24 h 之内不应进行试验(参见 GB&#x2F;T 2941)。试验之前，试样应在标准温度下(见 GB&#x2F;T 2941)调节至少 3 h；除非买方和制造厂另有协定，这一调节时间可为软管制造后 24 h 的一部分。</p><h4 id="5-试验程序-方法-A"><a href="#5-试验程序-方法-A" class="headerlink" title="5 试验程序(方法 A)"></a>5 试验程序(方法 A)</h4><p>将软管尽可能地放置在一平面上，将一端塞住，形成一气密密封。向软管内放入一个直径为软管内径 0.9 倍以下，精确到整数毫米的光滑实心球，然后将软管的开口端连接到真空泵和仪表上。在 60 s 之内将软管的内压降至规定的试验压力，并将此压力保持要求的时间，保持时间不应少于 10 min。</p><p>在保持规定压力的同时，检查软管外部是否有塌瘪或凹陷的迹象，然后倾斜软管，使实心球通过整根软管，以检查是否有因内部变形而引起的任何阻塞。</p><h4 id="6-试验程序-方法-B"><a href="#6-试验程序-方法-B" class="headerlink" title="6 试验程序(方法 B)"></a>6 试验程序(方法 B)</h4><p>在软管的两端安装上透明的气密封板，其中一端连接到真空泵和仪表上。在 60 s 之内将软管内压降至规定的试验压力，并将此压力保持要求的时间，保持时间不应少于 10 min。</p><p>在保持降低后的压力的同时，用通过一端的透明板照明，通过另一端透明板检查软管内部，再检查软管外部有无脱层、凹陷或塌瘪现象。</p><h4 id="7-试验报告"><a href="#7-试验报告" class="headerlink" title="7 试验报告"></a>7 试验报告</h4><p>a) 本标准编号；</p><p>b) 所试验的软管全称；</p><p>c) 所使用的试验方法；</p><p>d) 抽吸压力，负千帕；</p><p>e) 抽吸时间；</p><p>f) 试验过程中对软管的观测结果，如果适用，包括实心球是否通过整根软管试样；</p><p>g) 试验日期。</p><hr>]]>
-    </content>
-    <id>http://example.com/2026/11/28/%E6%A9%A1%E8%83%B6%E5%92%8C%E5%A1%91%E6%96%99%E8%BD%AF%E7%AE%A1%E5%8F%8A%E8%BD%AF%E7%AE%A1%E7%BB%84%E5%90%88%E4%BB%B6%E8%80%90%E5%90%B8%E6%89%81%E6%80%A7%E8%83%BD%E7%9A%84%E6%B5%8B%E5%AE%9A/</id>
-    <link href="http://example.com/2026/11/28/%E6%A9%A1%E8%83%B6%E5%92%8C%E5%A1%91%E6%96%99%E8%BD%AF%E7%AE%A1%E5%8F%8A%E8%BD%AF%E7%AE%A1%E7%BB%84%E5%90%88%E4%BB%B6%E8%80%90%E5%90%B8%E6%89%81%E6%80%A7%E8%83%BD%E7%9A%84%E6%B5%8B%E5%AE%9A/"/>
-    <published>2026-11-28T02:00:00.000Z</published>
-    <summary>橡胶和塑料软管及软管组合件耐吸扁性能的测定</summary>
-    <title>Hello World · 从这里开始</title>
     <updated>2026-11-28T02:00:00.000Z</updated>
   </entry>
   <entry>
@@ -112,7 +112,7 @@
     <link href="http://example.com/2026/11/26/%E4%B8%BB%E6%B5%81%E6%9D%90%E6%96%99%E4%B8%8E%E6%B8%A9%E5%BA%A6%E5%8C%BA%E9%97%B4%E5%AF%B9%E6%AF%94/"/>
     <published>2026-11-26T02:00:00.000Z</published>
     <summary>主流材料与温度区间对比</summary>
-    <title>主流材料与温度区间对比</title>
+    <title>主流胶管材料与温度区间对比</title>
     <updated>2026-11-26T02:00:00.000Z</updated>
   </entry>
   <entry>
